@@ -187,7 +187,10 @@ where
         .try_into()
         .unwrap();
 
-    let padded_tensor = Tensor::full(padded_dims, value, &tensor.device());
+    // Inherit the input dtype so F16 inputs (e.g. NeuFlow v2 weights) do not
+    // hit DTypeMismatch in burn-ir when the padded tensor defaults to F32.
+    let padded_tensor =
+        Tensor::full(padded_dims, value, (&tensor.device(), tensor.dtype()));
 
     padded_tensor.slice_assign(ranges, tensor)
 }
