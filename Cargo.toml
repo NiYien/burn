@@ -218,9 +218,9 @@ burn-vision = { path = "crates/burn-vision", version = "0.22.0-pre.1", default-f
 burn-wgpu = { path = "crates/burn-wgpu", version = "0.22.0-pre.1", default-features = false }
 
 ### For the main burn branch. ###
-cubecl = { git = "https://github.com/NiYien/cubecl", default-features = false, rev = "24f8d95af48a0ae1dcaca1c6e48cfe3a41755a79" }
-cubecl-common = { git = "https://github.com/NiYien/cubecl", default-features = false, rev = "24f8d95af48a0ae1dcaca1c6e48cfe3a41755a79" }
-cubecl-zspace = { git = "https://github.com/NiYien/cubecl", default-features = false, rev = "24f8d95af48a0ae1dcaca1c6e48cfe3a41755a79" }
+cubecl = { git = "https://github.com/NiYien/cubecl", default-features = false, rev = "8ec71b07d9116304f038e072fa288f992c2fa2b5" }
+cubecl-common = { git = "https://github.com/NiYien/cubecl", default-features = false, rev = "8ec71b07d9116304f038e072fa288f992c2fa2b5" }
+cubecl-zspace = { git = "https://github.com/NiYien/cubecl", default-features = false, rev = "8ec71b07d9116304f038e072fa288f992c2fa2b5" }
 cubek = { git = "https://github.com/tracel-ai/cubek", default-features = false, rev = "0d259b53ff086b727dc1cdf001d064585bbc78bc" }
 ### For local development. ###
 # cubecl = { path = "../cubecl/crates/cubecl", default-features = false }
